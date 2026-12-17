@@ -1,7 +1,7 @@
 ---
 baslik: "Kısa Lavabo Bataryası Yerine Ne Kullanılır? Fotoselli ve Uzun Çanak Lavabo Bataryası"
 aciklama: "Standart kısa lavabo bataryası yerine fotoselli batarya ya da çanak lavabo için uzun batarya: hangisi ne zaman mantıklı, sınırları ve Creavit modelleri."
-tarih: 2026-12-14
+tarih: 2026-12-16
 kategori: "batarya-ve-musluklar"
 altKategori: "lavabo-bataryasi"
 gorsel: "/images/posts/kisa-lavabo-bataryasi-yerine-fotoselli-ve-uzun-batarya-kapak.jpg"

@@ -1,7 +1,7 @@
 ---
 baslik: "Lavaboya Uygun Batarya Nasıl Seçilir? Gaga, Yükseklik ve Delik İçin 5 Kriter"
 aciklama: "Lavaboya uygun batarya seçerken lavabo tipine göre yüksekliğe, gaga uzunluğuna, batarya deliğine, sıçramaya ve montaj ayrıntılarına bakılır."
-tarih: 2026-12-11
+tarih: 2026-12-14
 kategori: "batarya-ve-musluklar"
 altKategori: "lavabo-bataryasi"
 gorsel: "/images/posts/lavaboya-uygun-batarya-nasil-secilir-kapak.jpg"

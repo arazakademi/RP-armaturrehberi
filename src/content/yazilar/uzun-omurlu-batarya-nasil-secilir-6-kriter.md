@@ -1,7 +1,7 @@
 ---
 baslik: "Uzun Ömürlü Batarya Nasıl Seçilir? Gövde, Kartuş ve Kaplama İçin 6 Kriter"
 aciklama: "Uzun ömürlü batarya için pirinç gövde, seramik kartuş, kaplama, perlatör, garanti ve montaj kriterlerini tablo ve örneklerle anlatıyoruz."
-tarih: 2026-12-14
+tarih: 2026-12-15
 kategori: "batarya-ve-musluklar"
 altKategori: "lavabo-bataryasi"
 gorsel: "/images/posts/uzun-omurlu-batarya-nasil-secilir-6-kriter-kapak.jpg"

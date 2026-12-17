@@ -1,7 +1,7 @@
 ---
 baslik: "Su Basıncına ve Kombiye Göre Duş Sistemi ve Batarya Nasıl Seçilir? 5 Kriter"
 aciklama: "Su basıncına ve kombiye göre duş sistemi seçerken başlık ölçüsüne, fonksiyon sayısına, termostatik çözüme ve sıcak-soğuk hat dengesine bakılır."
-tarih: 2026-12-11
+tarih: 2026-12-13
 kategori: "dus-urunleri"
 altKategori: "dus-sistemi"
 gorsel: "/images/posts/su-basincina-ve-kombiye-gore-dus-sistemi-nasil-secilir-kapak.jpg"

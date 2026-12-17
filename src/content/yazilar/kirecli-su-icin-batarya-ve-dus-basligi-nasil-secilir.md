@@ -1,7 +1,7 @@
 ---
 baslik: "Kireçli Su İçin Batarya ve Duş Başlığı Nasıl Seçilir? 5 Kriter"
 aciklama: "Kireçli suda batarya ve duş başlığı seçerken silikon uçlu nozullara, sökülebilir perlatöre, seramik kartuşa ve kaplamanın kireç izine bakılır."
-tarih: 2026-12-11
+tarih: 2026-12-13
 kategori: "dus-urunleri"
 altKategori: "dus-basligi"
 gorsel: "/images/posts/kirecli-su-icin-batarya-ve-dus-basligi-nasil-secilir-kapak.png"

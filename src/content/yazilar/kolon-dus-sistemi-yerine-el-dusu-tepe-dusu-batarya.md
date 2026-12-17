@@ -1,7 +1,7 @@
 ---
 baslik: "Kolon Duş Sistemi Yerine Ne Kullanılır? El Duş Seti, Tepe Duş Başlığı ve Banyo Bataryası"
 aciklama: "Kolon ya da tepe duş sistemi yerine el duş seti, tepe duş başlığı ve banyo bataryasıyla duşu parça parça kurmak: ne zaman mantıklı, sınırları neler?"
-tarih: 2026-12-14
+tarih: 2026-12-16
 kategori: "dus-urunleri"
 altKategori: "dus-sistemi"
 gorsel: "/images/posts/kolon-dus-sistemi-yerine-el-dusu-tepe-dusu-batarya-kapak.jpg"
